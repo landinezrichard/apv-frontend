@@ -1,16 +1,56 @@
-# React + Vite
+# Administrador Pacientes de Veterinaria (APV) 🐶🐱​🐹​🐰​- Frontend React​:
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Frontend en React para administrar pacientes de veterinaria.
 
-Currently, two official plugins are available:
+Tiene las siguientes características:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- CRU (Sin Delete) de "Veterinario".
+- CRUD de "Paciente".
+- Autenticación con JSON Web Token (JWT) Bearer Token.
+- Pantallas de: Login, Registro, Olvido Password, Listado y Creación de pacientes(Admin), Edición Perfil, Edición de password.
 
-## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Run Server 🏃​
 
-## Expanding the ESLint configuration
+Para **desarrollo**: 
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1) Instalar dependencias.
+
+```bash
+pnpm i
+```
+
+2) Crear en la raíz un archivo "**.env**", con la siguiente variable de entorno:
+
+`VITE_BACKEND_URL=http://localhost:PORT`
+
+3) Correr servidor con:
+
+```bash
+pnpm run dev
+```
+___
+
+Para **producción**: 
+
+1) Repetir pasos No.1 y No.2 de desarrollo.
+
+2) Correr servidor con:
+
+```bash
+pnpm run build
+```
+    
+## Screenshots
+
+![App Screenshot Login](./screenshots/preview-login.jpg)
+
+![App Screenshot Registro](./screenshots/preview-registro.jpg)
+
+![App Screenshot Olvido password](./screenshots/preview-olvido-password.jpg)
+
+![App Screenshot Admin](./screenshots/preview-admin.jpg)
+
+![App Screenshot Perfil](./screenshots/preview-perfil.jpg)
+
+![App Screenshot Cambio Password](./screenshots/preview-cambio-password.jpg)
